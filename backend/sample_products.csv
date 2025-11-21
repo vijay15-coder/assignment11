@@ -1,0 +1,4 @@
+name,unit,category,brand,stock,status,image
+Banana,kg,Fruits,Tropical Co,120,In Stock,https://via.placeholder.com/100
+Apple,kg,Fruits,Orchard,0,Out of Stock,https://via.placeholder.com/100
+Milk,litre,Dairy,DairyBest,50,In Stock,https://via.placeholder.com/100
